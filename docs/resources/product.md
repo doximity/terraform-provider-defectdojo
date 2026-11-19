@@ -51,5 +51,3 @@ resource "defectdojo_product" "example" {
 ### Read-Only
 
 - `id` (String) Identifier
-
-

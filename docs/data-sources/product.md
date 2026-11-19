@@ -46,5 +46,3 @@ data "defectdojo_product" "example" {
 - `team_manager_id` (Number) The ID of the user who is the manager for this product.
 - `technical_contact_id` (Number) The ID of the user who is the technical contact for this product.
 - `user_records` (Number) Estimate the number of user records within the application.
-
-
